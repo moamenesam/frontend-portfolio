@@ -129,7 +129,7 @@ export default function Hero() {
             <div className="label mt-1 flex items-center justify-between">
               <span>3D scene · drag it</span>
               <span className="relative hidden text-cream/35 sm:block">
-                <motion.span className="absolute right-0 top-0" style={reduce ? undefined : { opacity: robotOpacity }}>
+                <motion.span className="absolute right-0 top-0 whitespace-nowrap" style={reduce ? undefined : { opacity: robotOpacity }}>
                   Scroll to meet the human
                 </motion.span>
                 <motion.span className="absolute right-0 top-0 whitespace-nowrap" style={reduce ? undefined : { opacity: humanOpacity }}>
