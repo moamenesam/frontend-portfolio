@@ -25,10 +25,8 @@ export default function Nav() {
     >
       <nav className="shell flex h-16 items-center justify-between">
         <a href="#top" className="flex items-baseline gap-3">
-          <span className="font-mono text-[13px] tracking-tight text-lime">M.</span>
-          <span className="font-mono text-[10.5px] uppercase tracking-[0.24em] text-mist">
-            Moamen Essam
-          </span>
+          <span className="text-[15px] font-semibold text-lime">M.</span>
+          <span className="text-[14px] text-mist">Moamen Essam</span>
         </a>
 
         <div className="hidden items-center gap-8 md:flex">
@@ -36,7 +34,7 @@ export default function Nav() {
             <a
               key={l.href}
               href={l.href}
-              className="font-mono text-[10.5px] uppercase tracking-[0.22em] text-mist transition-colors hover:text-cream"
+              className="text-[14px] text-mist transition-colors hover:text-cream"
             >
               {l.label}
             </a>
@@ -45,9 +43,8 @@ export default function Nav() {
 
         <a
           href="mailto:moameneisam1@gmail.com"
-          className="group flex items-center gap-2 rounded-full border border-cream/15 px-4 py-1.5 font-mono text-[10.5px] uppercase tracking-[0.18em] text-cream/80 transition-colors hover:border-lime hover:text-lime"
+          className="rounded-full border border-cream/15 px-4 py-1.5 text-[13px] text-cream/80 transition-colors hover:border-lime hover:text-lime"
         >
-          <span className="h-1.5 w-1.5 rounded-full bg-lime" />
           Say hello
         </a>
       </nav>

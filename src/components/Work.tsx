@@ -14,7 +14,7 @@ export default function Work() {
             <h2 className="mt-5 display text-[clamp(40px,6vw,76px)]">
               Four products,
               <br />
-              <span className="italic text-cream/80">all running.</span>
+              <span className="text-cream/55">all running.</span>
             </h2>
           </div>
           <p className="max-w-[42ch] text-[15px] leading-relaxed text-mist lg:justify-self-end">
@@ -47,7 +47,7 @@ export default function Work() {
                   {p.stack.map((s) => (
                     <li
                       key={s}
-                      className="rounded-full border border-cream/12 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.14em] text-cream/55"
+                      className="rounded-full border border-cream/12 px-3 py-1 text-[12px] text-cream/55"
                     >
                       {s}
                     </li>

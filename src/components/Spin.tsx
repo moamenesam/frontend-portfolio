@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { projects } from '../data/projects'
 
-const colours = ['#C9F24D', '#FF6A3D', '#7CB8FF', '#F1EDE4', '#B58CFF']
+/** One accent for the whole site. */
+const ACCENT = '#C9F24D'
 
 const faces = [
   { transform: 'rotateY(0deg)', img: projects[0].image, label: 'Mehnty' },
@@ -13,7 +14,6 @@ const faces = [
 ]
 
 export default function Spin() {
-  const stage = useRef<HTMLDivElement>(null)
   const cube = useRef<HTMLDivElement>(null)
   const rot = useRef({ x: -16, y: 28 })
   const vel = useRef({ x: 0, y: 0.16 })
@@ -24,7 +24,6 @@ export default function Spin() {
     dx: 0,
     dy: 0,
   })
-  const [colour, setColour] = useState(colours[0])
   const [held, setHeld] = useState(false)
 
   useEffect(() => {
@@ -85,34 +84,15 @@ export default function Spin() {
       <div className="shell grid items-center gap-16 lg:grid-cols-[0.95fr_1.05fr]">
         <div>
           <span className="label">02 — Object</span>
-          <h2 className="mt-5 display text-[clamp(40px,6vw,76px)]">
+          <h2 className="mt-6 display text-[clamp(40px,6vw,76px)]">
             Take it
             <br />
-            <span className="italic text-cream/80">for a spin.</span>
+            <span className="text-cream/55">for a spin.</span>
           </h2>
-          <p className="mt-7 max-w-[44ch] text-[15px] leading-relaxed text-mist">
-            A cube of the work, built in CSS 3D: drag it, throw it, and pick the colour you like. No
+          <p className="mt-8 max-w-[44ch] text-[15px] leading-relaxed text-mist">
+            A cube of the work, built in CSS 3D: drag it, throw it, and it keeps turning on its own. No
             model files, no plugin, and it still answers on a phone.
           </p>
-
-          <div className="mt-10">
-            <span className="label">Colour</span>
-            <div className="mt-3 flex items-center gap-3">
-              {colours.map((c) => (
-                <button
-                  key={c}
-                  type="button"
-                  onClick={() => setColour(c)}
-                  aria-label={`Colour ${c}`}
-                  aria-pressed={colour === c}
-                  className={`h-8 w-8 rounded-full border transition-transform duration-200 hover:scale-110 ${
-                    colour === c ? 'border-cream/80' : 'border-transparent'
-                  }`}
-                  style={{ background: c, boxShadow: `0 0 0 4px ${c}22` }}
-                />
-              ))}
-            </div>
-          </div>
 
           <p className="label mt-10 text-cream/35">
             {held ? 'Rotating by hand' : 'Idle drift · grab to control'}
@@ -120,9 +100,8 @@ export default function Spin() {
         </div>
 
         <div
-          ref={stage}
           className="cube-stage relative flex h-[420px] touch-none select-none items-center justify-center sm:h-[520px]"
-          style={{ ['--cube-accent' as string]: colour }}
+          style={{ ['--cube-accent' as string]: ACCENT }}
           onPointerDown={onDown}
           onPointerMove={onMove}
           onPointerUp={onUp}
@@ -132,8 +111,8 @@ export default function Spin() {
         >
           <div
             aria-hidden
-            className="pointer-events-none absolute h-[300px] w-[300px] rounded-full opacity-40 blur-[90px] transition-colors duration-500 sm:h-[380px] sm:w-[380px]"
-            style={{ background: colour }}
+            className="pointer-events-none absolute h-[300px] w-[300px] rounded-full opacity-40 blur-[90px] sm:h-[380px] sm:w-[380px]"
+            style={{ background: ACCENT }}
           />
           <div className="cube cursor-grab active:cursor-grabbing" ref={cube}>
             {faces.map((f, i) => (
@@ -145,9 +124,7 @@ export default function Spin() {
                 {f.img ? (
                   <>
                     <img src={f.img} alt="" className="h-full w-full object-cover object-top opacity-80" />
-                    <span className="absolute bottom-3 left-3 z-10 font-mono text-[10px] uppercase tracking-[0.2em] text-cream/90">
-                      {f.label}
-                    </span>
+                    <span className="absolute bottom-3 left-3 z-10 text-[11px] text-cream/90">{f.label}</span>
                   </>
                 ) : (
                   <div className="flex h-full w-full items-center justify-center">
@@ -163,7 +140,7 @@ export default function Spin() {
           <div
             aria-hidden
             className="pointer-events-none absolute bottom-6 h-6 w-[62%] rounded-[50%] blur-xl"
-            style={{ background: `${colour}22` }}
+            style={{ background: `${ACCENT}22` }}
           />
         </div>
       </div>

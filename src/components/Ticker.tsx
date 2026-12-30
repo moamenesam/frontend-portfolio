@@ -9,10 +9,8 @@ export default function Ticker() {
           <div key={copy} className="flex items-center" aria-hidden={copy === 1}>
             {row.map((w, i) => (
               <span key={`${copy}-${i}`} className="flex items-center">
-                <span className="px-6 font-mono text-[11px] uppercase tracking-[0.26em] text-cream/45">
-                  {w}
-                </span>
-                <span aria-hidden className="h-1 w-1 rotate-45 bg-lime/60" />
+                <span className="px-6 text-[13px] text-cream/45">{w}</span>
+                <span aria-hidden className="h-3 w-px bg-cream/15" />
               </span>
             ))}
           </div>

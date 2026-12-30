@@ -16,7 +16,7 @@ export default function About() {
           <h2 className="mt-5 display text-[clamp(40px,6vw,72px)]">
             Front-end first.
             <br />
-            <span className="italic text-cream/80">Data next.</span>
+            <span className="text-cream/55">Data next.</span>
           </h2>
           <div className="relative mt-10 hidden w-[220px] lg:block">
             <img

@@ -14,7 +14,7 @@ export default function Contact() {
         <h2 className="mt-6 display text-[clamp(46px,9vw,120px)]">
           Let&rsquo;s build
           <br />
-          <span className="italic text-cream/80">something.</span>
+          <span className="text-cream/55">something.</span>
         </h2>
 
         <div className="mt-12 grid gap-10 border-t border-cream/10 pt-10 lg:grid-cols-[1.1fr_0.9fr]">
@@ -27,7 +27,7 @@ export default function Contact() {
             </span>
             <span
               aria-hidden
-              className="font-mono text-[12px] text-mist transition-transform duration-300 group-hover:translate-x-1 group-hover:text-lime"
+              className="text-[13px] text-mist transition-transform duration-300 group-hover:translate-x-1 group-hover:text-lime"
             >
               ↗
             </span>
@@ -40,7 +40,7 @@ export default function Contact() {
                   href={l.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="font-mono text-[11px] uppercase tracking-[0.2em] text-mist transition-colors hover:text-cream"
+                  className="text-[14px] text-mist transition-colors hover:text-cream"
                 >
                   {l.label}
                 </a>

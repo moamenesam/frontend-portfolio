@@ -36,7 +36,7 @@ export default function Hero() {
               Front-end developer · Minia, Egypt
             </motion.p>
 
-            <h1 className="mt-6 display text-[clamp(58px,12vw,138px)]">
+            <h1 className="mt-6 display text-[clamp(56px,11vw,128px)]">
               <span className="block overflow-hidden pb-[0.06em]">
                 <motion.span
                   className="block"
@@ -49,7 +49,7 @@ export default function Hero() {
               </span>
               <span className="block overflow-hidden pb-[0.06em]">
                 <motion.span
-                  className="block pl-[0.04em] italic text-cream/85"
+                  className="block text-cream/55"
                   initial={{ y: '112%' }}
                   animate={{ y: 0 }}
                   transition={{ duration: 1.05, ease: EASE, delay: 0.28 }}
@@ -60,7 +60,7 @@ export default function Hero() {
             </h1>
 
             <motion.p
-              className="mt-7 max-w-[46ch] text-[15px] leading-relaxed text-mist sm:text-base"
+              className="mt-8 max-w-[46ch] text-[15px] leading-relaxed text-mist sm:text-base"
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, ease: EASE, delay: 0.5 }}
@@ -70,14 +70,14 @@ export default function Hero() {
             </motion.p>
 
             <motion.div
-              className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4"
+              className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4"
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, ease: EASE, delay: 0.62 }}
             >
               <a
                 href="#work"
-                className="group inline-flex items-center gap-3 rounded-full bg-cream px-6 py-3 text-[13px] font-medium text-ink transition-colors hover:bg-lime"
+                className="group inline-flex items-center gap-3 rounded-full bg-cream px-6 py-3 text-[14px] font-medium text-ink transition-colors hover:bg-lime"
               >
                 See the work
                 <span aria-hidden className="transition-transform group-hover:translate-y-[2px]">
@@ -86,7 +86,7 @@ export default function Hero() {
               </a>
               <a
                 href="mailto:moameneisam1@gmail.com"
-                className="font-mono text-[11px] uppercase tracking-[0.18em] text-cream/70 link-underline"
+                className="text-[13px] text-cream/70 link-underline"
               >
                 moameneisam1@gmail.com
               </a>
@@ -126,13 +126,13 @@ export default function Hero() {
               />
             </div>
 
-            <div className="label mt-1 flex items-center justify-between">
-              <span>3D scene · drag it</span>
+            <div className="mt-2 flex items-center justify-between gap-6">
+              <span className="label">3D scene · drag it</span>
               <span className="relative hidden text-cream/35 sm:block">
-                <motion.span className="absolute right-0 top-0 whitespace-nowrap" style={reduce ? undefined : { opacity: robotOpacity }}>
+                <motion.span className="label absolute right-0 top-0 whitespace-nowrap" style={reduce ? undefined : { opacity: robotOpacity }}>
                   Scroll to meet the human
                 </motion.span>
-                <motion.span className="absolute right-0 top-0 whitespace-nowrap" style={reduce ? undefined : { opacity: humanOpacity }}>
+                <motion.span className="label absolute right-0 top-0 whitespace-nowrap" style={reduce ? undefined : { opacity: humanOpacity }}>
                   Moamen Essam · Minia
                 </motion.span>
               </span>
@@ -144,7 +144,7 @@ export default function Hero() {
           <div className="shell flex items-center justify-between gap-6 py-4">
             <span className="label">Open to front-end work</span>
             <span className="label hidden sm:block">React · TypeScript · Tailwind</span>
-            <span className="label flex items-center gap-2">
+            <span className="label flex items-center gap-3">
               Scroll
               <span aria-hidden className="inline-block h-px w-8 bg-cream/30" />
             </span>

@@ -11,10 +11,11 @@ export default {
         mist: '#8B918C',
         lime: '#C9F24D',
       },
+      // One family for the whole site: Inter Tight. No serif, no mono.
       fontFamily: {
-        display: ['"Instrument Serif"', 'Georgia', 'serif'],
         sans: ['"Inter Tight"', 'system-ui', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+        display: ['"Inter Tight"', 'system-ui', 'sans-serif'],
+        mono: ['"Inter Tight"', 'system-ui', 'sans-serif'],
       },
       letterSpacing: { tightest: '-0.045em' },
     },
